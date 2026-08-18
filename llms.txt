@@ -1,0 +1,30 @@
+# WebLens
+
+> Give your AI agent eyes to see the internet. WebLens installs, routes, and health-checks upstream tools for 8 zero-config platforms — Web, YouTube, RSS, GitHub, Bilibili, V2EX, Xueqiu, and web search. No login, no API key, no ban risk.
+
+## Quick Start
+
+- [Installation Guide](https://github.com/Nontylee/WebLens/blob/main/docs/install.md): Step-by-step setup instructions for AI agents
+- [README (中文)](https://github.com/Nontylee/WebLens/blob/main/README.md): Full documentation in Chinese
+- [README (English)](https://github.com/Nontylee/WebLens/blob/main/docs/README_en.md): Full documentation in English
+
+## Core Commands
+
+- [CLI Usage](https://github.com/Nontylee/WebLens/blob/main/docs/install.md): `weblens doctor --json` shows the active backend; agents then call upstream tools directly (`bili`, `yt-dlp`, `gh`, `mcporter`, etc.).
+
+## Key Features
+
+- Read any URL: web pages, YouTube videos (subtitles), GitHub repos, Bilibili videos, RSS feeds, V2EX topics, Xueqiu stock quotes
+- Search/discover: Exa web search, GitHub code/repo search, YouTube search, Bilibili search, V2EX topics, Xueqiu stocks
+- Self-diagnosis: `weblens doctor` checks what works and what needs setup
+- Auto-installs dependencies: `weblens install --env=auto`
+- Zero credentials: no login, no API key, no cookie storage
+- Optional proxy support for restricted networks
+
+## Troubleshooting
+
+- [Troubleshooting Guide](https://github.com/Nontylee/WebLens/blob/main/docs/troubleshooting.md): Common issues and solutions
+
+## Optional
+
+- [SKILL.md](https://github.com/Nontylee/WebLens/blob/main/weblens/skill/SKILL.md): Integration guide for AI agent frameworks (OpenClaw, Claude Code, etc.)
